@@ -13,12 +13,15 @@
 header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-bottom:20px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px}.logomark{width:48px;height:48px;border:1px solid #7895a6;border-radius:50%;position:relative;display:grid;place-content:center;font-family:monospace;font-size:12px;color:#fff}.logomark:before{content:"";position:absolute;border:1px solid #7895a6;border-radius:50%;width:38px;height:12px;left:4px;top:17px;transform:rotate(-35deg)}.logomark:after{content:"";position:absolute;background:var(--orange);border-radius:50%;width:6px;height:6px;top:10px;right:7px}.brand strong{font-size:17px;letter-spacing:.12em}.brand small{display:block;color:var(--soft);margin-top:5px;font-size:12px;letter-spacing:.13em}.status{font:12px monospace;letter-spacing:.09em;line-height:1.5;color:var(--orange);text-align:right}.status:before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;background:var(--orange);border-radius:50%}
 main{flex:1;min-width:0;display:grid;align-content:center;padding:40px 0;position:relative}.screen[hidden]{display:none!important}.screen{animation:appear .35s ease-out}h1{margin:0 0 14px;font-family:"Arial",sans-serif;font-size:clamp(2.6rem,7vw,5.1rem);line-height:.95;letter-spacing:-.055em;font-weight:800}h2{font-size:clamp(1.7rem,4.2vw,3rem);letter-spacing:-.035em;line-height:1.1;margin:10px 0 16px}p{color:var(--soft);font-size:1rem;line-height:1.7;max-width:62ch}.eyebrow{color:var(--orange);font:13px monospace;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px}.intro{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,5vw,70px);align-items:center}.card{background:linear-gradient(130deg,#142638e8,#0e1925f2);border:1px solid #30485c;border-radius:18px;padding:clamp(20px,4vw,32px);box-shadow:0 20px 70px #02081055}.card h2{font-size:1.45rem;letter-spacing:-.02em;margin:0 0 5px}.card-text{margin:0 0 22px;font-size:.92rem}.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px;min-width:0}.wide{grid-column:1/-1}label{font-size:.77rem;letter-spacing:.07em;text-transform:uppercase;color:#d2dde3;font-weight:700}input{min-width:0;width:100%;background:#0a151f;border:1px solid #4a6273;border-radius:8px;padding:13px;color:white;font-size:1.04rem;letter-spacing:.09em}input::placeholder{color:#758b9b;opacity:1}input[name="commander"]{letter-spacing:0}.invalid{border-color:var(--orange)}.action{width:100%;border:0;border-radius:10px;background:var(--orange);color:#14202a;padding:15px 18px;font-weight:800;font-size:1rem;min-height:52px;transition:filter .18s,transform .18s}.action:active{transform:scale(.985)}.action:hover{filter:brightness(1.1)}.action:disabled{background:#3d4c57;color:#a5b0b8;cursor:not-allowed;filter:none}.text-button{background:none;border:0;color:var(--soft);text-decoration:underline;padding:10px 0;font-size:.9rem}.error{margin:12px 0 0;color:#ffb49d;font-size:.91rem;line-height:1.45;min-height:1.35em}.progress{display:flex;align-items:center;gap:8px;margin:27px 0 0}.progress span{display:block;width:47px;height:4px;border-radius:99px;background:#304659}.progress span.active{background:var(--orange)}.meter{display:flex;align-items:center;gap:10px;justify-content:space-between;color:var(--soft);font-size:.84rem;padding:17px 0;border-top:1px solid var(--line)}.monitor{margin-top:30px;display:grid;grid-template-columns:1fr 1fr 1fr;border:1px solid var(--line);border-radius:10px;background:#0e1a26a6}.monitor div{padding:15px 10px;min-width:0;text-align:center}.monitor div+div{border-left:1px solid var(--line)}.monitor strong{display:block;font-size:1.25rem;color:var(--paper);font-variant-numeric:tabular-nums}.monitor small{font:10px monospace;color:var(--soft);letter-spacing:.06em}.checkgrid{display:grid;gap:10px;margin:20px 0}.check{display:flex;align-items:center;gap:13px;justify-content:space-between;text-align:left;padding:16px;background:#0b1723;border:1px solid #365064;color:var(--paper);border-radius:10px;min-height:58px}.check strong{font-size:1rem}.check small{display:block;font-size:.8rem;color:var(--soft);margin-top:5px;line-height:1.3}.check em{font-style:normal;font:12px monospace;color:var(--orange);white-space:nowrap}.check[aria-pressed="true"]{border-color:#517d70;background:#142a2b}.check[aria-pressed="true"] em{color:var(--mint)}.pill{display:inline-block;border:1px solid #5e827a;border-radius:100px;padding:7px 12px;color:var(--mint);font:12px monospace;letter-spacing:.04em;margin-bottom:18px}.launch-layout{text-align:center;max-width:630px;margin:auto}.launchstage{height:260px;width:100%;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:18px;margin:0 0 25px;background:radial-gradient(ellipse at center bottom,#3e5365,#0e1b29 50%,#0a131e);display:grid;place-content:center}.horizon{position:absolute;bottom:0;left:-15%;width:130%;height:45px;border:1px solid #7692a566;border-radius:50% 50% 0 0;background:#223242}.rocket{height:157px;width:56px;position:relative;filter:drop-shadow(0 3px 12px #a7c8d7aa)}.rocket .body{position:absolute;bottom:15px;left:13px;width:30px;height:102px;background:repeating-linear-gradient(0deg,#e9eef0 0,#e9eef0 21px,#15222d 21px,#15222d 29px);border:1px solid #acc2cf;border-radius:2px}.rocket .nose{position:absolute;top:0;left:20px;width:16px;height:39px;background:#e9eef0;clip-path:polygon(50% 0,70% 29%,70% 65%,100% 100%,0 100%,30% 65%,30% 29%)}.rocket .upper{position:absolute;top:38px;left:17px;width:22px;height:19px;background:#e9eef0;border:1px solid #acc2cf}.rocket .fin{position:absolute;bottom:14px;width:14px;height:29px;background:#c0cbd1;clip-path:polygon(100% 0,100% 100%,0 100%);left:2px}.rocket .fin.r{left:40px;transform:scaleX(-1)}.rocket .exhaust{position:absolute;left:18px;bottom:-20px;width:20px;height:36px;background:linear-gradient(#fff6d1,#ff9a59,#ff783000);clip-path:polygon(20% 0,80% 0,50% 100%);opacity:0}.rocket.launching{animation:lift 2.2s cubic-bezier(.45,.03,.73,.42) forwards}.rocket.launching .exhaust{opacity:1}.count{font-size:clamp(4.5rem,20vw,8rem);font-weight:800;letter-spacing:-.055em;line-height:1;font-variant-numeric:tabular-nums;color:var(--orange);margin:5px 0}.center{text-align:center}.center p{margin:14px auto}.letter{max-width:700px;margin:auto;text-align:center;border:1px solid #486174;background:linear-gradient(155deg,#15283bdc,#0b1520e8);border-radius:22px;padding:clamp(24px,6vw,52px)}.letter h1{font-size:clamp(2.75rem,8.5vw,5rem);line-height:1;letter-spacing:-.045em}.letter .quote{font-size:clamp(1.1rem,3vw,1.5rem);line-height:1.55;color:var(--paper);max-width:530px;margin:24px auto}.letter .sign{color:var(--orange);font-size:1.15rem;font-weight:700}.line{height:1px;background:var(--line);margin:25px 0}.mini{font-size:.82rem;color:#9db1bf;line-height:1.5}.letter .action{max-width:330px;margin-top:16px}.final-orbit{margin:0 auto 20px;width:94px;height:94px;border:1px solid #688696;border-radius:50%;position:relative;display:grid;place-content:center}.final-orbit:before{content:"";position:absolute;inset:30% -20%;border:1px solid #7892a3;border-radius:50%;transform:rotate(-30deg)}.final-orbit:after{content:"";width:10px;height:10px;border-radius:50%;background:var(--orange);position:absolute;right:-1px;top:21px}.final-orbit span{font-family:monospace;font-size:1.12rem;font-weight:700}.capsule{padding:14px 0 0;border-top:1px solid var(--line);margin-top:20px;color:var(--soft);font-size:.92rem;line-height:1.6}footer{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:14px;color:#a6b4c0;font:11px monospace;letter-spacing:.04em;gap:10px}
 @keyframes appear{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}@keyframes lift{0%{transform:translateY(0)}100%{transform:translateY(-330px) scale(.65)}}@media(max-width:720px){.frame{width:calc(100% - 28px);padding:16px 0;min-height:100svh}.intro{grid-template-columns:1fr;gap:22px}main{padding:28px 0}.brand strong{font-size:14px}.brand small{font-size:10px}.status{font-size:10px}.logomark{width:42px;height:42px}.logomark:before{width:34px;left:3px;top:14px}.monitor{margin-top:17px}.monitor strong{font-size:1.03rem}.monitor small{font-size:9px}.progress{margin-top:16px}.card{padding:19px}.fields{gap:12px}.launchstage{height:240px}.letter{padding:24px 20px}.eyebrow{margin-bottom:12px}.intro h1{font-size:clamp(2.8rem,12vw,4.2rem)}header{padding-bottom:14px}footer{font-size:9.5px}.orbit{width:130vw;height:70vw;left:4vw}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rocket.launching{opacity:0}}
+
+.header-controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.sound-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#101d2b;border:1px solid #486174;border-radius:7px;padding:9px 11px;color:var(--paper);font:700 12px monospace;white-space:nowrap;min-height:38px}.sound-toggle[aria-pressed="true"]{border-color:#63877c;color:var(--mint)}.sound-toggle svg{width:15px;height:15px;flex:none}.sound-toggle[aria-pressed="false"] .sound-wave{display:none}.transmission-button{display:inline-flex;gap:9px;align-items:center;justify-content:center;border:1px solid #597384;background:#10202e;color:var(--paper);font-weight:700;padding:13px 16px;border-radius:8px;min-height:46px;width:min(330px,100%);margin:14px auto 0}.transmission-button svg{width:17px;height:17px}.transmission-button:hover{border-color:var(--orange)}.transmission-button:disabled{opacity:.55;cursor:not-allowed}
+@media(max-width:720px){.header-controls{gap:6px;flex-direction:column;align-items:flex-end}.sound-toggle{min-height:32px;font-size:10px;padding:6px 8px}.sound-toggle svg{width:12px;height:12px}.header-controls .status{font-size:10px}}
 </style>
 </head>
 <body>
 <div class="sky" aria-hidden="true"><div class="orbit"></div><div class="orbit o2"></div><div class="orbit o3"></div></div>
 <div class="frame">
-<header><div class="brand"><div class="logomark">24</div><div><strong>MISSION M-24</strong><small>THE LOST SIGNAL</small></div></div><div class="status" id="status" role="status">SIGNAL LOCKED</div></header>
+<header><div class="brand"><div class="logomark">24</div><div><strong>MISSION M-24</strong><small>THE LOST SIGNAL</small></div></div><div class="header-controls"><div class="status" id="status" role="status">SIGNAL LOCKED</div><button type="button" class="sound-toggle" id="soundToggle" aria-pressed="true" aria-label="Sound on; mute sound"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path class="sound-wave" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg><span id="soundLabel">SOUND ON</span></button></div></header>
 <main>
 <section class="screen intro" id="login">
 <div>
@@ -68,7 +71,7 @@ main{flex:1;min-width:0;display:grid;align-content:center;padding:40px 0;positio
 <div class="line"></div><p class="quote"><strong id="finalName">Commander</strong>,<br>Never let the distance to your dreams make you doubt <span class="sign">your ability to reach them.</span></p><p class="quote" style="font-size:1.35rem;font-weight:700;color:#FC865B">Your journey continues.</p>
 <p class="quote">Keep exploring, keep dreaming, and never stop believing in yourself.</p><p class="sign">Happy 24th birthday.</p>
 <div class="capsule"><strong>One last mission:</strong> open your sealed final transmission, then write a letter to your 30-year-old self. Seal your time capsule until 2033.</div>
-<button class="action" id="saveLog">Save mission completion</button><br><button class="text-button" id="playAgain">Restart terminal</button>
+<button type="button" class="transmission-button" id="replayVoice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m8 5 12 7-12 7z"/></svg>Play final transmission</button><br><button class="action" id="saveLog">Save mission completion</button><br><button class="text-button" id="playAgain">Restart terminal</button>
 </div>
 </section>
 </main>
@@ -81,25 +84,93 @@ const sky=document.querySelector('.sky');
 let r=1307;const rand=()=>((r=r*16807%2147483647)-1)/2147483646;
 for(let i=0;i<100;i++){const s=document.createElement('i');s.className='star';s.style.left=(rand()*100)+'%';s.style.top=(rand()*100)+'%';const size=rand()>.96?3:rand()>.7?2:1;s.style.width=size+'px';s.style.height=size+'px';s.style.opacity=(.14+rand()*.55).toFixed(2);sky.appendChild(s)}
 const screens=['login','preflight','launchScreen','final'];let name='',timer=null,endTimer=null;
+/* Original, real-time mission sound design. No external audio or music. */
+let soundEnabled=true, audioCtx=null, master=null, noiseBuffer=null;
+const playing=new Set();
+const speech=typeof window.speechSynthesis==='object'?window.speechSynthesis:null;
+const canSpeak=!!speech&&typeof window.SpeechSynthesisUtterance==='function';
+function audioUnlock(){
+ if(!soundEnabled)return;
+ try {
+  if(!audioCtx){const C=window.AudioContext||window.webkitAudioContext;if(!C)return;
+   audioCtx=new C();master=audioCtx.createGain();master.gain.value=.22;master.connect(audioCtx.destination)}
+  if(audioCtx.state==='suspended')audioCtx.resume().catch(()=>{});
+ }catch(e){}
+}
+function silence(){
+ if(speech)try{speech.cancel()}catch(e){}
+ for(const n of [...playing]){try{n.stop()}catch(e){}}
+ playing.clear();
+}
+function soundState(on){
+ soundEnabled=on;
+ $('soundToggle').setAttribute('aria-pressed',String(on));
+ $('soundToggle').setAttribute('aria-label',on?'Sound on; mute sound':'Sound off; enable sound');
+ $('soundLabel').textContent=on?'SOUND ON':'SOUND OFF';
+ if(on)audioUnlock();else silence();
+}
+function register(src){playing.add(src);src.onended=()=>playing.delete(src)}
+function ping(freq=660,duration=.12,offset=0,amp=.16){
+ if(!soundEnabled||!audioCtx||!master)return;
+ try{const t=audioCtx.currentTime+offset,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type='sine';o.frequency.setValueAtTime(freq,t);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(amp,t+.012);g.gain.exponentialRampToValueAtTime(.0001,t+duration);
+  o.connect(g);g.connect(master);register(o);o.start(t);o.stop(t+duration+.025)
+ }catch(e){}
+}
+function radioNoise(duration=.18,offset=0,volume=.12,low=850,high=2300){
+ if(!soundEnabled||!audioCtx||!master)return;
+ try{if(!noiseBuffer){noiseBuffer=audioCtx.createBuffer(1,Math.ceil(audioCtx.sampleRate*4),audioCtx.sampleRate);const v=noiseBuffer.getChannelData(0);for(let i=0;i<v.length;i++)v[i]=Math.random()*2-1}
+  const src=audioCtx.createBufferSource(),f=audioCtx.createBiquadFilter(),g=audioCtx.createGain(),t=audioCtx.currentTime+offset;
+  src.buffer=noiseBuffer;src.loop=true;f.type='bandpass';f.frequency.value=Math.sqrt(low*high);f.Q.value=.55;
+  g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(volume,t+Math.min(.035,duration*.2));g.gain.exponentialRampToValueAtTime(.0001,t+duration);
+  src.connect(f);f.connect(g);g.connect(master);register(src);src.start(t);src.stop(t+duration+.03)
+ }catch(e){}
+}
+function say(text,rate=1.04){
+ if(!soundEnabled||!canSpeak)return;
+ try{speech.cancel();const u=new window.SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=rate;u.pitch=.84;u.volume=.8;
+  const voices=speech.getVoices(),voice=voices.find(v=>v.lang==='en-US'&&/Daniel|Alex|David|Guy|Google US English/.test(v.name))||voices.find(v=>v.lang==='en-US');if(voice)u.voice=voice;
+  speech.speak(u)
+ }catch(e){}
+}
+function validSignal(){radioNoise(.14);ping(740,.13,.13);ping(980,.19,.30);say('Mission control. Transmission verified. Prepare for systems check.')}
+function invalidSignal(){ping(250,.20);ping(190,.24,.22)}
+function readiness(on,all){ping(on?830:370,.10);if(all){ping(1050,.18,.15);say('All systems ready. You are go for launch.')}}
+function countdownSound(t){ping(t<=3?1050:720,.11,0,.11);say(String(t),1.22)}
+function launchSound(){
+ if(!soundEnabled)return;
+ // Short, low-passed original white-noise/low-frequency rocket rumble.
+ radioNoise(2.2,0,.48,45,200);
+ if(audioCtx&&master)try{const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='triangle';o.frequency.setValueAtTime(58,t);o.frequency.exponentialRampToValueAtTime(31,t+2.1);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.3,t+.16);g.gain.exponentialRampToValueAtTime(.0001,t+2.2);o.connect(g);g.connect(master);register(o);o.start(t);o.stop(t+2.25)}catch(e){}
+ say('Liftoff!',1.04)
+}
+function finalTransmission(){
+ if(!soundEnabled)return;
+ radioNoise(.17);ping(850,.22,.15);
+ say('Commander '+(name||'of mission M twenty four')+'. Mission complete. Twenty four years on Earth. An entire universe ahead. Never let the distance to your dreams make you doubt your ability to reach them. Keep exploring. Keep dreaming. Happy twenty fourth birthday.',.92);
+}
+$('soundToggle').addEventListener('click',()=>{soundState(!soundEnabled);if(soundEnabled)ping(820,.13)});
+$('replayVoice').addEventListener('click',()=>{if(!soundEnabled)soundState(true);audioUnlock();finalTransmission()});
+
 function show(id,status){screens.forEach(s=>$(s).hidden=s!==id);$('status').textContent=status;window.scrollTo({top:0,behavior:'auto'});}
 function stopTimers(){if(timer!==null){clearInterval(timer);timer=null}if(endTimer!==null){clearTimeout(endTimer);endTimer=null}}
 const checks=[...document.querySelectorAll('.check')];
 function resetChecks(){checks.forEach(b=>{b.setAttribute('aria-pressed','false');b.querySelector('em').textContent='ARM'});$('systemsCount').textContent='0/3';$('launch').disabled=true;}
-function restart(){stopTimers();resetChecks();$('rocket').classList.remove('launching');$('count').textContent='T−10';$('launchTitle').textContent='All systems go.';$('launchCopy').textContent='Stand by for launch.';$('skip').hidden=false;$('error').textContent='';$('access').reset();[...$('access').querySelectorAll('input')].forEach(i=>{i.classList.remove('invalid');i.removeAttribute('aria-invalid')});show('login','SIGNAL LOCKED');}
+function restart(){stopTimers();silence();resetChecks();$('rocket').classList.remove('launching');$('count').textContent='T−10';$('launchTitle').textContent='All systems go.';$('launchCopy').textContent='Stand by for launch.';$('skip').hidden=false;$('error').textContent='';$('access').reset();[...$('access').querySelectorAll('input')].forEach(i=>{i.classList.remove('invalid');i.removeAttribute('aria-invalid')});show('login','SIGNAL LOCKED');}
 $('access').addEventListener('submit',e=>{
- e.preventDefault();name=$('commander').value.trim();const fields={call:'ADAMI',vehicle:'551',payload:'NOVA',origin:'0203'};
+ e.preventDefault();audioUnlock();name=$('commander').value.trim();const fields={call:'ADAMI',vehicle:'551',payload:'NOVA',origin:'0203'};
  let bad=[];
  const entries=[['commander',name.length>0],...Object.entries(fields).map(([k,v])=>[k,$(k).value.trim().toUpperCase()===v])];
  entries.forEach(([k,valid])=>{$(k).classList.toggle('invalid',!valid);$(k).setAttribute('aria-invalid',String(!valid));if(!valid)bad.push(k)});
- if(bad.length){const labels={commander:'commander name',call:'call sign',vehicle:'vehicle code',payload:'payload',origin:'archive date'};$('error').textContent='Signal verification failed. Recheck: '+bad.map(k=>labels[k]).join(', ')+'.';$(bad[0]).focus();return;}
- $('error').textContent='';$('greeting').textContent='Welcome, Commander '+name+'. All four fragments are verified. Complete the readiness check to authorize launch.';resetChecks();show('preflight','TRANSMISSION VERIFIED');
+ if(bad.length){const labels={commander:'commander name',call:'call sign',vehicle:'vehicle code',payload:'payload',origin:'archive date'};$('error').textContent='Signal verification failed. Recheck: '+bad.map(k=>labels[k]).join(', ')+'.';$(bad[0]).focus();invalidSignal();return;}
+ $('error').textContent='';$('greeting').textContent='Welcome, Commander '+name+'. All four fragments are verified. Complete the readiness check to authorize launch.';resetChecks();show('preflight','TRANSMISSION VERIFIED');validSignal();
 });
-checks.forEach(b=>b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));b.querySelector('em').textContent=on?'READY':'ARM';const n=checks.filter(c=>c.getAttribute('aria-pressed')==='true').length;$('systemsCount').textContent=n+'/3';$('launch').disabled=n!==3;}));
+checks.forEach(b=>b.addEventListener('click',()=>{audioUnlock();const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));b.querySelector('em').textContent=on?'READY':'ARM';const n=checks.filter(c=>c.getAttribute('aria-pressed')==='true').length;$('systemsCount').textContent=n+'/3';$('launch').disabled=n!==3;readiness(on,n===3);}));
 $('restart').addEventListener('click',restart);
-function finalize(){stopTimers();$('finalName').textContent=name||'Commander';show('final','MISSION COMPLETE');}
-$('launch').addEventListener('click',()=>{if($('launch').disabled)return;stopTimers();show('launchScreen','COUNTDOWN ACTIVE');let t=10;$('count').textContent='T−'+t;
-timer=setInterval(()=>{t--;if(t>0){$('count').textContent='T−'+t;return}clearInterval(timer);timer=null;$('count').textContent='LIFTOFF';$('count').style.fontSize='clamp(2.8rem,12vw,5rem)';$('launchTitle').textContent='Signal restored.';$('launchCopy').textContent='You are clear to explore.';$('rocket').classList.add('launching');$('status').textContent='MISSION IN FLIGHT';endTimer=setTimeout(finalize,2300)},1000)});
-$('skip').addEventListener('click',finalize);
+function finalize(){stopTimers();silence();$('finalName').textContent=name||'Commander';show('final','MISSION COMPLETE');finalTransmission();}
+$('launch').addEventListener('click',()=>{if($('launch').disabled)return;audioUnlock();silence();stopTimers();show('launchScreen','COUNTDOWN ACTIVE');let t=10;$('count').textContent='T−'+t;countdownSound(t);
+timer=setInterval(()=>{t--;if(t>0){$('count').textContent='T−'+t;countdownSound(t);return}clearInterval(timer);timer=null;$('count').textContent='LIFTOFF';$('count').style.fontSize='clamp(2.8rem,12vw,5rem)';$('launchTitle').textContent='Signal restored.';$('launchCopy').textContent='You are clear to explore.';$('rocket').classList.add('launching');$('status').textContent='MISSION IN FLIGHT';launchSound();endTimer=setTimeout(finalize,2300)},1000)});
+$('skip').addEventListener('click',()=>{audioUnlock();finalize()});
 $('playAgain').addEventListener('click',()=>{$('count').style.fontSize='';restart()});
 $('saveLog').addEventListener('click',()=>{const msg='MISSION M-24 | THE LOST SIGNAL\n\nCommander: '+(name||'Commander')+'\nResult: Mission complete.\nThe signal has been recovered.\n\n24 years on Earth. An entire universe ahead.\nKeep exploring.\n';const url=URL.createObjectURL(new Blob([msg],{type:'text/plain'}));const a=document.createElement('a');a.href=url;a.download='M24-Mission-Complete.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)});
 })();
