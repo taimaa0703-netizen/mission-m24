@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0b1420">
+<title>Mission M-24 | The Lost Signal</title>
+<style>
+:root{color-scheme:dark;--ink:#09131d;--panel:#101d2b;--line:#304659;--soft:#aebfca;--paper:#f4f7f5;--orange:#ff956d;--mint:#a6e6c6}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;background:#09131d;color:var(--paper);font-family:"Arial",sans-serif;overflow-x:hidden}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;background:radial-gradient(ellipse at 78% 25%,#263f53 0%,#101e2d 28%,#09131d 72%);z-index:-1}.star{position:absolute;background:#cde2ee;border-radius:50%;opacity:.45}.orbit{position:absolute;border:1px solid #44627855;border-radius:50%;width:80vw;height:44vw;top:4vh;left:34vw;transform:rotate(-28deg)}.orbit.o2{width:95vw;height:64vw;top:-12vh;left:28vw}.orbit.o3{width:70vw;height:23vw;top:51vh;left:20vw}.frame{width:min(100% - 40px,1040px);margin:auto;min-height:100svh;display:flex;flex-direction:column;padding:28px 0}
+header{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-bottom:20px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px}.logomark{width:48px;height:48px;border:1px solid #7895a6;border-radius:50%;position:relative;display:grid;place-content:center;font-family:monospace;font-size:12px;color:#fff}.logomark:before{content:"";position:absolute;border:1px solid #7895a6;border-radius:50%;width:38px;height:12px;left:4px;top:17px;transform:rotate(-35deg)}.logomark:after{content:"";position:absolute;background:var(--orange);border-radius:50%;width:6px;height:6px;top:10px;right:7px}.brand strong{font-size:17px;letter-spacing:.12em}.brand small{display:block;color:var(--soft);margin-top:5px;font-size:12px;letter-spacing:.13em}.status{font:12px monospace;letter-spacing:.09em;line-height:1.5;color:var(--orange);text-align:right}.status:before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;background:var(--orange);border-radius:50%}
+main{flex:1;min-width:0;display:grid;align-content:center;padding:40px 0;position:relative}.screen[hidden]{display:none!important}.screen{animation:appear .35s ease-out}h1{margin:0 0 14px;font-family:"Arial",sans-serif;font-size:clamp(2.6rem,7vw,5.1rem);line-height:.95;letter-spacing:-.055em;font-weight:800}h2{font-size:clamp(1.7rem,4.2vw,3rem);letter-spacing:-.035em;line-height:1.1;margin:10px 0 16px}p{color:var(--soft);font-size:1rem;line-height:1.7;max-width:62ch}.eyebrow{color:var(--orange);font:13px monospace;letter-spacing:.12em;text-transform:uppercase;margin-bottom:16px}.intro{display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,5vw,70px);align-items:center}.card{background:linear-gradient(130deg,#142638e8,#0e1925f2);border:1px solid #30485c;border-radius:18px;padding:clamp(20px,4vw,32px);box-shadow:0 20px 70px #02081055}.card h2{font-size:1.45rem;letter-spacing:-.02em;margin:0 0 5px}.card-text{margin:0 0 22px;font-size:.92rem}.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px;min-width:0}.wide{grid-column:1/-1}label{font-size:.77rem;letter-spacing:.07em;text-transform:uppercase;color:#d2dde3;font-weight:700}input{min-width:0;width:100%;background:#0a151f;border:1px solid #4a6273;border-radius:8px;padding:13px;color:white;font-size:1.04rem;letter-spacing:.09em}input::placeholder{color:#758b9b;opacity:1}input[name="commander"]{letter-spacing:0}.invalid{border-color:var(--orange)}.action{width:100%;border:0;border-radius:10px;background:var(--orange);color:#14202a;padding:15px 18px;font-weight:800;font-size:1rem;min-height:52px;transition:filter .18s,transform .18s}.action:active{transform:scale(.985)}.action:hover{filter:brightness(1.1)}.action:disabled{background:#3d4c57;color:#a5b0b8;cursor:not-allowed;filter:none}.text-button{background:none;border:0;color:var(--soft);text-decoration:underline;padding:10px 0;font-size:.9rem}.error{margin:12px 0 0;color:#ffb49d;font-size:.91rem;line-height:1.45;min-height:1.35em}.progress{display:flex;align-items:center;gap:8px;margin:27px 0 0}.progress span{display:block;width:47px;height:4px;border-radius:99px;background:#304659}.progress span.active{background:var(--orange)}.meter{display:flex;align-items:center;gap:10px;justify-content:space-between;color:var(--soft);font-size:.84rem;padding:17px 0;border-top:1px solid var(--line)}.monitor{margin-top:30px;display:grid;grid-template-columns:1fr 1fr 1fr;border:1px solid var(--line);border-radius:10px;background:#0e1a26a6}.monitor div{padding:15px 10px;min-width:0;text-align:center}.monitor div+div{border-left:1px solid var(--line)}.monitor strong{display:block;font-size:1.25rem;color:var(--paper);font-variant-numeric:tabular-nums}.monitor small{font:10px monospace;color:var(--soft);letter-spacing:.06em}.checkgrid{display:grid;gap:10px;margin:20px 0}.check{display:flex;align-items:center;gap:13px;justify-content:space-between;text-align:left;padding:16px;background:#0b1723;border:1px solid #365064;color:var(--paper);border-radius:10px;min-height:58px}.check strong{font-size:1rem}.check small{display:block;font-size:.8rem;color:var(--soft);margin-top:5px;line-height:1.3}.check em{font-style:normal;font:12px monospace;color:var(--orange);white-space:nowrap}.check[aria-pressed="true"]{border-color:#517d70;background:#142a2b}.check[aria-pressed="true"] em{color:var(--mint)}.pill{display:inline-block;border:1px solid #5e827a;border-radius:100px;padding:7px 12px;color:var(--mint);font:12px monospace;letter-spacing:.04em;margin-bottom:18px}.launch-layout{text-align:center;max-width:630px;margin:auto}.launchstage{height:260px;width:100%;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:18px;margin:0 0 25px;background:radial-gradient(ellipse at center bottom,#3e5365,#0e1b29 50%,#0a131e);display:grid;place-content:center}.horizon{position:absolute;bottom:0;left:-15%;width:130%;height:45px;border:1px solid #7692a566;border-radius:50% 50% 0 0;background:#223242}.rocket{height:157px;width:56px;position:relative;filter:drop-shadow(0 3px 12px #a7c8d7aa)}.rocket .body{position:absolute;bottom:15px;left:13px;width:30px;height:102px;background:repeating-linear-gradient(0deg,#e9eef0 0,#e9eef0 21px,#15222d 21px,#15222d 29px);border:1px solid #acc2cf;border-radius:2px}.rocket .nose{position:absolute;top:0;left:20px;width:16px;height:39px;background:#e9eef0;clip-path:polygon(50% 0,70% 29%,70% 65%,100% 100%,0 100%,30% 65%,30% 29%)}.rocket .upper{position:absolute;top:38px;left:17px;width:22px;height:19px;background:#e9eef0;border:1px solid #acc2cf}.rocket .fin{position:absolute;bottom:14px;width:14px;height:29px;background:#c0cbd1;clip-path:polygon(100% 0,100% 100%,0 100%);left:2px}.rocket .fin.r{left:40px;transform:scaleX(-1)}.rocket .exhaust{position:absolute;left:18px;bottom:-20px;width:20px;height:36px;background:linear-gradient(#fff6d1,#ff9a59,#ff783000);clip-path:polygon(20% 0,80% 0,50% 100%);opacity:0}.rocket.launching{animation:lift 2.2s cubic-bezier(.45,.03,.73,.42) forwards}.rocket.launching .exhaust{opacity:1}.count{font-size:clamp(4.5rem,20vw,8rem);font-weight:800;letter-spacing:-.055em;line-height:1;font-variant-numeric:tabular-nums;color:var(--orange);margin:5px 0}.center{text-align:center}.center p{margin:14px auto}.letter{max-width:700px;margin:auto;text-align:center;border:1px solid #486174;background:linear-gradient(155deg,#15283bdc,#0b1520e8);border-radius:22px;padding:clamp(24px,6vw,52px)}.letter h1{font-size:clamp(2.75rem,8.5vw,5rem);line-height:1;letter-spacing:-.045em}.letter .quote{font-size:clamp(1.1rem,3vw,1.5rem);line-height:1.55;color:var(--paper);max-width:530px;margin:24px auto}.letter .sign{color:var(--orange);font-size:1.15rem;font-weight:700}.line{height:1px;background:var(--line);margin:25px 0}.mini{font-size:.82rem;color:#9db1bf;line-height:1.5}.letter .action{max-width:330px;margin-top:16px}.final-orbit{margin:0 auto 20px;width:94px;height:94px;border:1px solid #688696;border-radius:50%;position:relative;display:grid;place-content:center}.final-orbit:before{content:"";position:absolute;inset:30% -20%;border:1px solid #7892a3;border-radius:50%;transform:rotate(-30deg)}.final-orbit:after{content:"";width:10px;height:10px;border-radius:50%;background:var(--orange);position:absolute;right:-1px;top:21px}.final-orbit span{font-family:monospace;font-size:1.12rem;font-weight:700}.capsule{padding:14px 0 0;border-top:1px solid var(--line);margin-top:20px;color:var(--soft);font-size:.92rem;line-height:1.6}footer{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:14px;color:#a6b4c0;font:11px monospace;letter-spacing:.04em;gap:10px}
+@keyframes appear{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}@keyframes lift{0%{transform:translateY(0)}100%{transform:translateY(-330px) scale(.65)}}@media(max-width:720px){.frame{width:calc(100% - 28px);padding:16px 0;min-height:100svh}.intro{grid-template-columns:1fr;gap:22px}main{padding:28px 0}.brand strong{font-size:14px}.brand small{font-size:10px}.status{font-size:10px}.logomark{width:42px;height:42px}.logomark:before{width:34px;left:3px;top:14px}.monitor{margin-top:17px}.monitor strong{font-size:1.03rem}.monitor small{font-size:9px}.progress{margin-top:16px}.card{padding:19px}.fields{gap:12px}.launchstage{height:240px}.letter{padding:24px 20px}.eyebrow{margin-bottom:12px}.intro h1{font-size:clamp(2.8rem,12vw,4.2rem)}header{padding-bottom:14px}footer{font-size:9.5px}.orbit{width:130vw;height:70vw;left:4vw}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rocket.launching{opacity:0}}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div class="orbit"></div><div class="orbit o2"></div><div class="orbit o3"></div></div>
+<div class="frame">
+<header><div class="brand"><div class="logomark">24</div><div><strong>MISSION M-24</strong><small>THE LOST SIGNAL</small></div></div><div class="status" id="status" role="status">SIGNAL LOCKED</div></header>
+<main>
+<section class="screen intro" id="login">
+<div>
+<div class="eyebrow">Stage 05 / Launch terminal</div>
+<h1>The lost<br>signal.</h1>
+<p>Commander, enter the four answers you collected. Then get ready to launch.</p>
+<div class="progress" aria-label="Mission progress: authentication"><span class="active"></span><span></span><span></span><span></span></div>
+<div class="monitor" aria-label="Mission information"><div><strong>04</strong><small>FRAGMENTS</small></div><div><strong>M-24</strong><small>MISSION</small></div><div><strong>STBY</strong><small>VEHICLE</small></div></div>
+</div>
+<div class="card">
+<h2>Access clearance</h2><p class="card-text">Hint: use the second Morse word for the Call Sign, then copy the other three codes from your field log.</p>
+<form id="access" novalidate>
+<div class="fields">
+<div class="field wide"><label for="commander">Commander name</label><input id="commander" name="commander" autocomplete="off" placeholder="Your first name" maxlength="40" required></div>
+<div class="field"><label for="call">01 / Call sign</label><input id="call" maxlength="5" placeholder="5 letters" autocapitalize="characters" autocomplete="off" spellcheck="false" required></div>
+<div class="field"><label for="vehicle">02 / Vehicle</label><input id="vehicle" maxlength="3" placeholder="3 digits" inputmode="numeric" autocomplete="off" required></div>
+<div class="field"><label for="payload">03 / Payload</label><input id="payload" maxlength="4" placeholder="4 letters" autocapitalize="characters" autocomplete="off" spellcheck="false" required></div>
+<div class="field"><label for="origin">04 / Origin</label><input id="origin" maxlength="4" placeholder="DDMM" inputmode="numeric" autocomplete="off" required></div>
+</div>
+<p class="error" id="error" aria-live="polite"></p>
+<button class="action" type="submit">Authenticate transmission</button>
+</form>
+</div>
+</section>
+<section class="screen intro" id="preflight" hidden>
+<div><span class="pill">SIGNAL RECOVERED</span><div class="eyebrow">Preflight / Clearance</div><h1>Systems<br>check.</h1><p id="greeting"></p><div class="progress"><span class="active"></span><span class="active"></span><span></span><span></span></div><div class="monitor"><div><strong>04/04</strong><small>FRAGMENTS</small></div><div><strong id="systemsCount">0/3</strong><small>SYSTEMS</small></div><div><strong>GO</strong><small>CLEARANCE</small></div></div></div>
+<div class="card">
+<h2>Flight readiness</h2><p class="card-text">Tap each of the three systems until it says READY. Then start the countdown.</p>
+<div class="checkgrid">
+<button class="check" type="button" aria-pressed="false"><span><strong>Navigation</strong><small>Trajectory and guidance</small></span><em>ARM</em></button>
+<button class="check" type="button" aria-pressed="false"><span><strong>Communications</strong><small>Recovered signal and telemetry</small></span><em>ARM</em></button>
+<button class="check" type="button" aria-pressed="false"><span><strong>Flight systems</strong><small>Vehicle readiness simulation</small></span><em>ARM</em></button>
+</div>
+<button class="action" id="launch" disabled>Begin countdown</button>
+<button class="text-button" id="restart" type="button">Return to access terminal</button>
+</div>
+</section>
+<section class="screen launch-layout" id="launchScreen" hidden>
+<div class="eyebrow">Final sequence / Mission M-24</div>
+<div class="launchstage" aria-hidden="true"><div class="horizon"></div><div class="rocket" id="rocket"><div class="nose"></div><div class="upper"></div><div class="body"></div><div class="fin"></div><div class="fin r"></div><div class="exhaust"></div></div></div>
+<div class="count" id="count" aria-live="polite">T−10</div><h2 id="launchTitle">All systems go.</h2><p id="launchCopy">Stand by for launch.</p><button type="button" class="text-button" id="skip">Skip animation</button>
+</section>
+<section class="screen" id="final" hidden>
+<div class="letter">
+<div class="final-orbit"><span>M-24</span></div><div class="eyebrow">Mission complete / Final transmission</div>
+<h1>24 years<br>on Earth.</h1><h2>An entire universe ahead.</h2>
+<div class="line"></div><p class="quote"><strong id="finalName">Commander</strong>,<br>Never let the distance to your dreams make you doubt <span class="sign">your ability to reach them.</span></p><p class="quote" style="font-size:1.35rem;font-weight:700;color:#FC865B">Your journey continues.</p>
+<p class="quote">Keep exploring, keep dreaming, and never stop believing in yourself.</p><p class="sign">Happy 24th birthday.</p>
+<div class="capsule"><strong>One last mission:</strong> open your sealed final transmission, then write a letter to your 30-year-old self. Seal your time capsule until 2033.</div>
+<button class="action" id="saveLog">Save mission completion</button><br><button class="text-button" id="playAgain">Restart terminal</button>
+</div>
+</section>
+</main>
+<footer><span>PERSONAL BIRTHDAY MISSION · FICTIONAL SIMULATION</span><span>M-24 / END OF TRANSMISSION</span></footer>
+</div>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const sky=document.querySelector('.sky');
+let r=1307;const rand=()=>((r=r*16807%2147483647)-1)/2147483646;
+for(let i=0;i<100;i++){const s=document.createElement('i');s.className='star';s.style.left=(rand()*100)+'%';s.style.top=(rand()*100)+'%';const size=rand()>.96?3:rand()>.7?2:1;s.style.width=size+'px';s.style.height=size+'px';s.style.opacity=(.14+rand()*.55).toFixed(2);sky.appendChild(s)}
+const screens=['login','preflight','launchScreen','final'];let name='',timer=null,endTimer=null;
+function show(id,status){screens.forEach(s=>$(s).hidden=s!==id);$('status').textContent=status;window.scrollTo({top:0,behavior:'auto'});}
+function stopTimers(){if(timer!==null){clearInterval(timer);timer=null}if(endTimer!==null){clearTimeout(endTimer);endTimer=null}}
+const checks=[...document.querySelectorAll('.check')];
+function resetChecks(){checks.forEach(b=>{b.setAttribute('aria-pressed','false');b.querySelector('em').textContent='ARM'});$('systemsCount').textContent='0/3';$('launch').disabled=true;}
+function restart(){stopTimers();resetChecks();$('rocket').classList.remove('launching');$('count').textContent='T−10';$('launchTitle').textContent='All systems go.';$('launchCopy').textContent='Stand by for launch.';$('skip').hidden=false;$('error').textContent='';$('access').reset();[...$('access').querySelectorAll('input')].forEach(i=>{i.classList.remove('invalid');i.removeAttribute('aria-invalid')});show('login','SIGNAL LOCKED');}
+$('access').addEventListener('submit',e=>{
+ e.preventDefault();name=$('commander').value.trim();const fields={call:'ADAMI',vehicle:'551',payload:'NOVA',origin:'0203'};
+ let bad=[];
+ const entries=[['commander',name.length>0],...Object.entries(fields).map(([k,v])=>[k,$(k).value.trim().toUpperCase()===v])];
+ entries.forEach(([k,valid])=>{$(k).classList.toggle('invalid',!valid);$(k).setAttribute('aria-invalid',String(!valid));if(!valid)bad.push(k)});
+ if(bad.length){const labels={commander:'commander name',call:'call sign',vehicle:'vehicle code',payload:'payload',origin:'archive date'};$('error').textContent='Signal verification failed. Recheck: '+bad.map(k=>labels[k]).join(', ')+'.';$(bad[0]).focus();return;}
+ $('error').textContent='';$('greeting').textContent='Welcome, Commander '+name+'. All four fragments are verified. Complete the readiness check to authorize launch.';resetChecks();show('preflight','TRANSMISSION VERIFIED');
+});
+checks.forEach(b=>b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));b.querySelector('em').textContent=on?'READY':'ARM';const n=checks.filter(c=>c.getAttribute('aria-pressed')==='true').length;$('systemsCount').textContent=n+'/3';$('launch').disabled=n!==3;}));
+$('restart').addEventListener('click',restart);
+function finalize(){stopTimers();$('finalName').textContent=name||'Commander';show('final','MISSION COMPLETE');}
+$('launch').addEventListener('click',()=>{if($('launch').disabled)return;stopTimers();show('launchScreen','COUNTDOWN ACTIVE');let t=10;$('count').textContent='T−'+t;
+timer=setInterval(()=>{t--;if(t>0){$('count').textContent='T−'+t;return}clearInterval(timer);timer=null;$('count').textContent='LIFTOFF';$('count').style.fontSize='clamp(2.8rem,12vw,5rem)';$('launchTitle').textContent='Signal restored.';$('launchCopy').textContent='You are clear to explore.';$('rocket').classList.add('launching');$('status').textContent='MISSION IN FLIGHT';endTimer=setTimeout(finalize,2300)},1000)});
+$('skip').addEventListener('click',finalize);
+$('playAgain').addEventListener('click',()=>{$('count').style.fontSize='';restart()});
+$('saveLog').addEventListener('click',()=>{const msg='MISSION M-24 | THE LOST SIGNAL\n\nCommander: '+(name||'Commander')+'\nResult: Mission complete.\nThe signal has been recovered.\n\n24 years on Earth. An entire universe ahead.\nKeep exploring.\n';const url=URL.createObjectURL(new Blob([msg],{type:'text/plain'}));const a=document.createElement('a');a.href=url;a.download='M24-Mission-Complete.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)});
+})();
+</script>
+</body>
+</html>
