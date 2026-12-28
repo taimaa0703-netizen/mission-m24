@@ -18,11 +18,13 @@
 <script>
 'use strict';
 const $=id=>document.getElementById(id), stages=['access','ready','flight','wish','certificate'];
-const expected={call:'ADAMI',vehicle:'551',payload:'NOVA',origin:'0203'};
+const expected={call:['ADAMI','ADMI','ادمي','آدمي','أدمي'],vehicle:['551'],payload:['NOVA'],origin:['0203']};
+const answerLabels={call:'كلمة النداء',vehicle:'رمز القفل',payload:'الإشارة',origin:'التاريخ'};
+const normalizeAnswer=value=>value.normalize('NFKC').trim().toUpperCase().replace(/[٠-٩۰-۹]/g,d=>String('٠١٢٣٤٥٦٧٨٩'.includes(d)?'٠١٢٣٤٥٦٧٨٩'.indexOf(d):'۰۱۲۳۴۵۶۷۸۹'.indexOf(d))); 
 const rocket=$('rocket'), clipStart=850, clipEnd=906;
 const source='https://images-assets.nasa.gov/video/KSC-19690716-MH-NAS01-0001-Apollo_11_Historical_Footage_and_Broll-DVC_1560/KSC-19690716-MH-NAS01-0001-Apollo_11_Historical_Footage_and_Broll-DVC_1560~orig.mp4';
 function show(id){if(id!=='flight')rocket.pause();stages.forEach(s=>$(s).hidden=s!==id);document.querySelectorAll('.stepmeter i').forEach((e,i)=>e.classList.toggle('done',i<=stages.indexOf(id)));window.scrollTo(0,0)}
-$('codes').addEventListener('submit',e=>{e.preventDefault();let wrong=[];Object.keys(expected).forEach(k=>{const input=$(k),valid=input.value.trim().toUpperCase()===expected[k];input.setAttribute('aria-invalid',String(!valid));if(!valid)wrong.push(input)});if(wrong.length){$('error').textContent='في جواب أو أكثر مش مضبوط، ارجع للسجل وحاول مرة ثانية.';wrong[0].focus();return}$('error').textContent='';show('ready')});
+$('codes').addEventListener('submit',e=>{e.preventDefault();let wrong=[];Object.keys(expected).forEach(k=>{const input=$(k),valid=expected[k].includes(normalizeAnswer(input.value));input.setAttribute('aria-invalid',String(!valid));if(!valid)wrong.push(k)});if(wrong.length){$('error').textContent='راجع '+wrong.map(k=>answerLabels[k]).join('، ')+' وحاول مرة ثانية.';$(wrong[0]).focus();return}$('error').textContent='';show('ready')});
 const systems=Array.from(document.querySelectorAll('.system'));
 function progress(){const n=systems.filter(b=>b.getAttribute('aria-pressed')==='true').length;$('counter').textContent=n+' / 3 SYSTEMS READY';$('launch').disabled=n!==3}
 systems.forEach(b=>b.addEventListener('click',()=>{const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',String(on));b.querySelector('.state').textContent=on?'✓ READY':'OFF';progress()}));
